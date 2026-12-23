@@ -1,0 +1,158 @@
+{
+  "manifest_version": 3,
+  "name": "Echidna Rice",
+  "version": "1.0.0",
+  "description": "Dark sage-green theme matching the echidna rice",
+  "icons": {
+    "128": "icon128.png"
+  },
+  "theme": {
+    "colors": {
+      "frame": [
+        33,
+        32,
+        32
+      ],
+      "frame_inactive": [
+        33,
+        32,
+        32
+      ],
+      "frame_incognito": [
+        33,
+        32,
+        32
+      ],
+      "frame_incognito_inactive": [
+        33,
+        32,
+        32
+      ],
+      "toolbar": [
+        37,
+        37,
+        37
+      ],
+      "toolbar_text": [
+        242,
+        242,
+        242
+      ],
+      "toolbar_button_icon": [
+        242,
+        242,
+        242
+      ],
+      "bookmark_text": [
+        242,
+        242,
+        242
+      ],
+      "tab_text": [
+        195,
+        217,
+        172
+      ],
+      "tab_background_text": [
+        160,
+        166,
+        155
+      ],
+      "tab_background_text_inactive": [
+        160,
+        166,
+        155
+      ],
+      "tab_background_text_incognito": [
+        160,
+        166,
+        155
+      ],
+      "tab_background_text_incognito_inactive": [
+        160,
+        166,
+        155
+      ],
+      "button_background": [
+        37,
+        37,
+        37
+      ],
+      "omnibox_background": [
+        33,
+        32,
+        32
+      ],
+      "omnibox_text": [
+        242,
+        242,
+        242
+      ],
+      "toolbar_field": [
+        33,
+        32,
+        32
+      ],
+      "toolbar_field_text": [
+        242,
+        242,
+        242
+      ],
+      "toolbar_field_border": [
+        64,
+        64,
+        64
+      ],
+      "toolbar_field_focus": [
+        37,
+        37,
+        37
+      ],
+      "toolbar_field_text_focus": [
+        242,
+        242,
+        242
+      ],
+      "toolbar_field_border_focus": [
+        195,
+        217,
+        172
+      ],
+      "toolbar_field_separator": [
+        64,
+        64,
+        64
+      ],
+      "toolbar_top_separator": [
+        64,
+        64,
+        64
+      ],
+      "toolbar_bottom_separator": [
+        64,
+        64,
+        64
+      ],
+      "ntp_background": [
+        33,
+        32,
+        32
+      ],
+      "ntp_text": [
+        242,
+        242,
+        242
+      ],
+      "ntp_link": [
+        195,
+        217,
+        172
+      ],
+      "ntp_header": [
+        37,
+        37,
+        37
+      ]
+    }
+  }
+}

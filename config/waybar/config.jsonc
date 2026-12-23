@@ -1,0 +1,113 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 78,
+    "exclusive": true,
+    "margin-top": 0,
+    "margin-left": 0,
+    "margin-right": 0,
+    "margin-bottom": -10,
+    "reload_style_on_change": true,
+    "include": [
+        "~/.config/waybar/modules.jsonc"
+    ],
+    "modules-left": [
+        "mango/workspaces",
+        "group/clock-pill",
+        "custom/dunst",
+    ],
+
+    "modules-center": [
+    ],
+
+    "modules-right": [
+        "custom/quran",
+        "group/japanese",
+        "tray",
+        "pulseaudio",
+    ],
+
+    "group/clock-pill": {
+        "orientation": "horizontal",
+        "modules": [
+            "clock#date",
+            "clock#time",
+        ],
+    },
+
+    "group/japanese": {
+        "orientation": "horizontal",
+        "modules": [
+            "custom/phrase",
+            "image#crescent",
+        ],
+    },
+
+    "mango/workspaces": {
+        "format": "{icon}",
+        "on-click": "activate",
+        "hide-empty": true,
+        "format-icons": {
+            "active": "󱓻",
+            "1": "١",
+            "2": "٢",
+            "3": "٣",
+            "4": "٤",
+            "5": "٥",
+            "6": "٦",
+            "7": "٧",
+            "8": "٨",
+            "9": "٩",
+            "10": "١٠"
+        }
+    },
+
+    "image#crescent": {
+        "path": "~/.config/waybar/crescent.svg",
+        "size": 24,
+        "tooltip": false
+    },
+
+    "custom/phrase": {
+        "format": "<span font='Noto Naskh Arabic 12' color='#f2f2f2'>الصحة تاج على رؤوس الأصحاء لا يراه إلا المرضى</span>",
+        "tooltip": "Health is a crown on the heads of the healthy; only the sick see it.",
+        "tooltip-format": "Health is a crown on the heads of the healthy; only the sick see it."
+    },
+
+    "tray": {
+        "on-click": "toggle",
+        "tooltip": true,
+        "spacing": 10,
+        "icon-size": 16,
+        "icons-size-miltiplier": 1,
+        "show-passive-items": false
+    },
+
+    "custom/quran": {
+        "format": "<span color='#c3d9ac'>{icon}</span> {text}",
+        "format-icons": {
+            "playing": "",
+            "paused": "",
+            "stopped": ""
+        },
+        "return-type": "json",
+        "interval": 0.25,
+        "exec-on-event": true,
+        "exec": "~/.local/bin/quran.py waybar",
+        "on-click": "~/.local/bin/quran.py click",
+        "on-click-right": "~/.local/bin/quran.py menu",
+        "on-click-middle": "~/.local/bin/quran.py next",
+        "on-scroll-up": "~/.local/bin/quran.py vol up",
+        "on-scroll-down": "~/.local/bin/quran.py vol down",
+        "tooltip": true
+    },
+
+    "custom/dunst": {
+        "format": "{}",
+        "interval": "once",
+        "signal": 8,
+        "exec": "~/.config/waybar/dunst.sh",
+        "on-click": "~/.config/waybar/dunst.sh toggle",
+        "tooltip": true
+    }
+}

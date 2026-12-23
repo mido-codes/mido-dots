@@ -1,0 +1,15 @@
+# generated/cache files
+**/__pycache__/
+*.pyc
+**/Cached Theme.pak
+**/Cached Theme.pak.*
+.DS_Store
+
+# secrets / private data (never commit)
+.ssh/
+gnupg/
+gh/
+BraveSoftware/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Power Menu
+Comment=Log out, suspend, reboot or shut down
+Exec=@HOME@/.config/mango/scripts/power-menu.sh
+Icon=system-shutdown
+Terminal=false
+Categories=System;
